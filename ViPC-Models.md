@@ -44,7 +44,7 @@ All the goodness of ViPC-1 with the added power of an i3-6300 Skylake, 8 GB DDR4
 | Display►4K          |  1 @ 30 Hz  |  1 @ 30 Hz  |
 | Operating System    |    Ubuntu   | Win 10 Home |
 | ViCase Model / Size | Value - 6L  | Mini - 6 L  |
-| ViPC Cost           |   **\$425 US**   |   **\$827 US**   |
+| ViPC Cost           | **425 USD** |**827 USD**  |
 
 [3]: #vipc-1 "Very quiet and environmentally friendly budget PC"
 [4]: #vipc-3 "High quality and super silent work horse. Made from industrial grade components."
@@ -73,7 +73,7 @@ We are designers, photographers, engineers, IT professions and Gamer. We wanted 
 | Display►4K          |     1 @ 30 Hz    |     2 @ 60 Hz    |
 | Windows 10 Version  |       Home       |       Home       |
 | Extras►Wireless     |        No        |    802.11 a/c    |
-| ViPC Cost           |  **\$980 US**    | **\$1466 US**    |
+| ViPC Cost           |  **980 USD**     | **1466 USD**     |
 
 
 # Gaming
@@ -106,7 +106,7 @@ We are hardcore gamer by heart. And it does not hurt that we are also designer a
 | Display►4K          |    2 @ 60 Hz   |     2 @ 60 Hz    |
 | Windows 10 Version  |      Home      |       Home       |
 | ViCase Model / Size |  Value - 6L    |   Small -9L      |
-| ViPC Cost           |     **617**    |     **1359**     |
+| ViPC Cost           |   **617 USD**  |  **1359 USD**    |
 
 
 # Design
@@ -134,7 +134,7 @@ We are designers, photographers, engineers, IT professions and Gamer. We wanted 
 | Windows 10 Version  |        Pro       |        Pro       |
 | Extras►Wireless     |        No        |    802.11 a/c    |
 | ViCase Model        |       Mini       |       Mini       |
-| ViPC Cost           |  **\$1194 US**   |  **\US2086 US**  |
+| ViPC Cost           |  **1194 USD**    |  **2086 USD**   |
 
 
 
@@ -163,7 +163,7 @@ We are designers, photographers, engineers, IT professions and Gamer. We wanted 
 | Extras►Wireless           |        No        |        No        |       No       |        No        |        No        |    802.11 a/c    |        No        |    802.11 a/c    |
 | ViCase Model              |       Value      |       Mini       |      Value     |       Small      |       Mini       |       Mini       |        Alu       |        Alu       |
 | PSU                       |     200W Gold    |     300W Gold    |      200W      |     400W Gold    |     300W Gold    |     300W Gold    |     300W Gold    |     300W Gold    |
-| ViPC Cost                 |   **\$425 US**   |   **\$827 US**   |  **\$617 US**  |   **\$1359 US**  |   **\$1194 US**  |   **\$2086 US**  |   **\$1010 US**  |   **\$1496 US**  |
+| ViPC Cost                 |   **425 USD**    |   **827 USD**    |  **617 USD**   |   **1359 USD**   |   **1194 USD**   |   **2086 USD**   |   **1010 USD**   |   **1496 USD**   |
 
 
 
