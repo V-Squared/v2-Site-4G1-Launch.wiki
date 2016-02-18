@@ -1,6 +1,6 @@
 
-[TOC]
 
+# Table of Content
 - [A ViPC for every use](#a-vipc-for-every-use)
 - [Specs and Comparison](#specs-and-comparison)
 - [ViPC Features Explained](#vipc-features-explained)
@@ -9,10 +9,10 @@
 # A ViPC for every use
 - CPU Demanding
    - [General Purpose](#general-purpose-pc)
-   - Extreme Apps
+   - [Extreme Apps](#extreme-apps) (Data Base Server, Virtualization, Solidworks, ...)
 - GPU Demanding
-   - Gaming
-   - Design
+   - [Gaming](#gaming)
+   - [Design](#design)
 
 
 # General Purpose PC
@@ -20,7 +20,7 @@
 ViPC-1 and ViPC-3 are virtually [silent][12]. For all intents and purposes they will feel like a fan-less PC, with the benefits of lower cost and increased longevity due to lower PC temperatures. These models are build with [industrial grade][17] parts. You can expect them to last over 10 years, even if you run them 24/7. These are also our most Eco friendly models with only 1W sleep and under 15W at normal operations.
 
 ## Designed for Creatives by Creatives
-We are designers, photographers, engineers and IT professions. We wanted a computer that is stylish, small and quiet, yet made of desktop parts. All ViPC come with a Desktop GPU or a free PCIe slot, putting them head and shoulders above common Mini PCs and All-In-One PCs. As designers we demanded more from a computer than to merely function. It also must be a joy to use and nice to look at. For more information, please check out -> ViPC Features ???
+We are designers, photographers, engineers, IT professions and Gamer. We wanted a computer that is stylish, small, quiet and portable! Yet made of desktop parts. All ViPC come with a Desktop GPU or a free PCIe slot, putting them head and shoulders above common Mini PCs and All-In-One PCs. As designers we demanded more from a computer than to merely function. It also must be a joy to use, nice to look at and streamline working in a creative team. For more information, please check out → [ViPC Features](#link-not-ready-yet) ??? & [Modular PC Computing](#link-not-ready-yet) ???
 
 
 ## ViPC-1: Budget Workhorse
@@ -29,8 +29,9 @@ The ideal general purpose PC: Silent, durable, low power consumption, good looki
 ## ViPC-3: Efficient Power House
 All the goodness of ViPC-1 with the added power of an i3-6300 Skylake, 8 GB DDR4 and 0.5 TB SSD. This is a very powerful machine that will work smooth even through tasks such as 4K Video Editing, swift media file conversion, etc ... 
 
+## Comparison
 
-| Features            | [ViPC-1][3] | [ViPC-3][4] |
+| &nbsp;              | [ViPC-1][3] | [ViPC-3][4] |
 |---------------------|:-----------:|:-----------:|
 | [Quiet Level][11]   | [silent][12]| [silent][12]|
 | [Grade][15]        |[industrial][17]|[industrial][17]|
@@ -43,39 +44,127 @@ All the goodness of ViPC-1 with the added power of an i3-6300 Skylake, 8 GB DDR4
 | Display►4K          |  1 @ 30 Hz  |  1 @ 30 Hz  |
 | Operating System    |    Ubuntu   | Win 10 Home |
 | ViCase Model / Size | Value - 6L  | Mini - 6 L  |
-| ViPC Cost           |   **425**   |   **827**   |
+| ViPC Cost           |   **\$425 US**   |   **\$827 US**   |
 
 [3]: #vipc-1 "Very quiet and environmentally friendly budget PC"
 [4]: #vipc-3 "High quality and super silent work horse. Made from industrial grade components."
 
 
+# Extreme Apps
+
+## Extremely Creative
+These power workstations will slice through demanding creative work, such as [Photo Editing in Lightroom](#link-not-ready-yet) ???, [Data Base development](#link-not-ready-yet) ???, [Developer Machine with Virtualization](#link-not-ready-yet) ???, [4K Video Editing in Lightworks](#link-not-ready-yet) ???, [Design or Photo Rendering in Solidworks](#link-not-ready-yet) ???. You will be hard pressed to find a ready build workstation with this kind of CPU and SSD performance in the same price bracket. With only 6L size this powerhouse fits into your briefcase to bring it where you need it! Because they are built without HDD and GPU cards in combination with our magic ViCase three chamber airflow design they are virtually silent. Once you worked with a silent PC for one day you will never go back to a regular PC! If you do need HDD and GPU check out our [ViPC Design](#design) product line.
+
+## Designed for Creatives by Creatives
+We are designers, photographers, engineers, IT professions and Gamer. We wanted a computer that is stylish, small, quiet and portable! Yet made of desktop parts. All ViPC come with a Desktop GPU or a free PCIe slot, putting them head and shoulders above common Mini PCs and All-In-One PCs. As designers we demanded more from a computer than to merely function. It also must be a joy to use, nice to look at and streamline working in a creative team. For more information, please check out → [ViPC Features](#link-not-ready-yet) ??? & [Modular PC Computing](#link-not-ready-yet) ???
+
+## Comparison
+|&nbsp;               |  [ViPC-6400][9]  |  [ViPC-6700][10] |
+|---------------------|:----------------:|:----------------:|
+| [Quiet Level][11]   |   [silent][12]   |   [silent][12]   |
+| [Grade][15]         | [industrial][17] | [industrial][17] |
+| CPU►Model           |      i5-6400     |      i7-6700     |
+| CPU►Clock           |      3.6 GHz     |      4.0 GHz     |
+| Memory              |     8GB-DDR4     |     16GB-DDR4    |
+| GPU►Model           |      HD 530      |      HD 530      |
+| SSD►GB              |      480 GB      |      500 GB      |
+| SSD►Speed           |     1040 MB/s    |     2500 MB/s    |
+| Display►Total Ports |         2        |         3        |
+| Display►4K          |     1 @ 30 Hz    |     2 @ 60 Hz    |
+| Windows 10 Version  |       Home       |       Home       |
+| Extras►Wireless     |        No        |    802.11 a/c    |
+| ViPC Cost           |  **\$980 US**    | **\$1466 US**    |
+
+
+# Gaming
+## ViPC-750, the Console Killer
+ViPC-750 is the logical step up to a console. It features the same small size and portability, but is even more quiet and cooler looking! At fist \$600 US will look 50 % more expensive than a console. But when factoring in that you no longer need a yearly subscription of \$60 US to play your MMO games. And on top of it you enjoy increadible savings when buying your games on Steam with their up to 85% discounts on their frequent sales events. Suddenly ViPC-750 will look like a good deal when compared to a console. And then look at what you get more: The GTX 750 Ti is renowned to deliver a marked up game play experience over console. ViPC-750 comes with a quad core CPU, meaning all high end titles of Steam will play. And you can add lots of extra fun with mods. Of course you get a fully functional and powerful PC too! Ah, and power gamer prefer the precise control of a game mouse over the console's game pad.
+
+## ViPC-950, the High End Game PC
+The GTX 950 is unarguably the sweet spot GPU card for the High-End Gaming PC! The ViPC-950 PC comes with it and delivers everything else for a sweet gaming experience: A 240 GB fast SSD, 1 TB disk with lots of space, a fast Quad Core i5 and Windows 10. Spec wise ViPC-950 is like any other High End Game PC. Bit ViCase-750 is second to none to do all this in a 9L case, a similar size and even more portable and quiet than an XBox. Read on in the next chapter how ViPC-950 comes with a killer design that will take your breath away and opens new game experiences to you:
+
+## Designed for Gamer by Gamer
+We are hardcore gamer by heart. And it does not hurt that we are also designer and engineers too! We wanted a game computer that is stylish, small, quiet, cost efficient and portable! Yet made of desktop parts for the obvious reason of best price to performance ratio! And we wanted our Game PC to look bad ass and make our friends green with envy!  With a size similar to an XBox it is easy to bring it to your friends or simply to the living room for a games session full of fun. And it is a very serious PC too! For more of its killer features → [ViPC Features](#link-not-ready-yet) ??? & [Modular PC Computing](#link-not-ready-yet) ???
+
+
+## Comparison
+|  &nbsp;             |  [ViPC-750][5] |   [ViPC-970][6]  |
+|---------------------|:--------------:|:----------------:|
+| [Quiet Level][11]   |  [quieted][14] |   [quieted][14]  |
+| [Grade][15]         | [standard][16] | [industrial][17] |
+| CPU►Model           |     A-5350     |      i5-6400     |
+| CPU►Clock           |    2.05 GHz    |      3.6 GHz     |
+| CPU►Cores           |        4       |         4        |
+| Memory              |    8GB-DDR3    |     8GB-DDR4     |
+| GPU►Model           |   GTX 750 Ti   |      GTX 970     |
+| GPU►Memory          |    2GB-GDDR5   |     4GB-GDDR5    |
+| SSD►GB              |        -       |      240 GB      |
+| SSD►Speed           |        -       |     520 MB/s     |
+| HDD►Size            |   500 GB Blue  |     1 TB Red     |
+| HDD►Benchmark       |       150      |        150       |
+| Display►Total Ports |        6       |         6        |
+| Display►4K          |    2 @ 60 Hz   |     2 @ 60 Hz    |
+| Windows 10 Version  |      Home      |       Home       |
+| ViCase Model / Size |  Value - 6L    |   Small -9L      |
+| ViPC Cost           |     **617**    |     **1359**     |
+
+
+# Design
+
+## Designed for Creatives by Creatives
+We are designers, photographers, engineers, IT professions and Gamer. We wanted a computer that is stylish, small, quiet and portable! Yet made of desktop parts. All ViPC come with a Desktop GPU or a free PCIe slot, putting them head and shoulders above common Mini PCs and All-In-One PCs. As designers we demanded more from a computer than to merely function. It also must be a joy to use, nice to look at and streamline working in a creative team. For more information, please check out → [ViPC Features](#link-not-ready-yet) ??? & [Modular PC Computing](#link-not-ready-yet) ???
+
+## Comparison
+| &nbsp;              |   [ViPC-620][7]  |  [ViPC-1200][8]  |
+|---------------------|:----------------:|:----------------:|
+| [Quiet Level][11]   |    [quiet][13]   |    [quiet][13]   |
+| [Grade][15]         | [industrial][17] | [industrial][17] |
+| CPU►Model           |      i5-6400     |      i7-6700     |
+| CPU►Clock           |      3.6 GHz     |      4.0 GHz     |
+| Memory              |     16GB-DDR4    |     32GB-DDR4    |
+| GPU►Model           |       K620       |       K1200      |
+| GPU►Memory          |     2GB-DDR3     |     4GB-GDDR5    |
+| GPU►CUDA Cores      |        384       |        512       |
+| SSD►GB              |      240 GB      |      512 GB      |
+| SSD►Speed           |     520 MB/s     |     2500 MB/s    |
+| HDD►Size            |     1 TB Red     |     2 TB Red     |
+| HDD►Benchmark       |     150 MB/s     |     300 MB/s     |
+| Display►Total Ports |         4        |         6        |
+| Display►4K          |     1 @ 60 Hz    |     6 @ 60 Hz    |
+| Windows 10 Version  |        Pro       |        Pro       |
+| Extras►Wireless     |        No        |    802.11 a/c    |
+| ViCase Model        |       Mini       |       Mini       |
+| ViPC Cost           |  **\$1194 US**   |  **\US2086 US**  |
+
+
+
 
 # Specs and Comparison
+| &nbsp;                    |    [ViPC-1][3]   |    [ViPC-3][4]   |  [ViPC-750][5] |   [ViPC-970][6]  |   [ViPC-620][7]  |  [ViPC-1200][8]  |  [ViPC-6400][9]  |  [ViPC-6700][10] |
+|---------------------------|:----------------:|:----------------:|:--------------:|:----------------:|:----------------:|:----------------:|:----------------:|:----------------:|
+| Group                     |       Work       |       Work       |      Game      |       Game       |      Design      |      Design      |      Extreme     |      Extreme     |
+| [Quiet Level][11]         |   [silent][12]   |   [silent][12]   |  [quieted][14] |   [quieted][14]  |    [quiet][13]   |    [quiet][13]   |   [silent][12]   |   [silent][12]   |
+| [Grade][15]               | [industrial][17] | [industrial][17] | [standard][16] | [industrial][17] | [industrial][17] | [industrial][17] | [industrial][17] | [industrial][17] |
+| CPU►Model                 |      A-5350      |      i3-6100     |     A-5350     |      i5-6400     |      i5-6400     |      i7-6700     |      i5-6400     |      i7-6700     |
+| CPU►Clock                 |     2.05 GHz     |      3.7 GHz     |    2.05 GHz    |      3.6 GHz     |      3.6 GHz     |      4.0 GHz     |      3.6 GHz     |      4.0 GHz     |
+| CPU►Cores                 |         4        |         2        |        4       |         4        |         4        |         4        |         4        |         4        |
+| CPU►Cooler                |       boxed      |     Cooler-L     |      boxed     |     Cooler-XL    |     Cooler-XL    |     Cooler-XL    |     Cooler-XL    |     Cooler-XL    |
+| Memory                    |     4GB-DDR3     |     8GB-DDR4     |    8GB-DDR3    |     8GB-DDR4     |     16GB-DDR4    |     32GB-DDR4    |     8GB-DDR4     |     16GB-DDR4    |
+| GPU►Model                 |     Radeon R3    |      HD 530      |   GTX 750 Ti   |      GTX 970     |       K620       |       K1200      |      HD 530      |      HD 530      |
+| GPU►Memory                |      Shared      |      Shared      |    2GB-GDDR5   |     4GB-GDDR5    |     2GB-DDR3     |     4GB-GDDR5    |      Shared      |      Shared      |
+| GPU►CUDA Cores            |         0        |         0        |       640      |       1664       |        384       |        512       |         0        |         0        |
+| SSD►GB                    |      240 GB      |      480 GB      |        -       |      240 GB      |      240 GB      |      512 GB      |      480 GB      |      500 GB      |
+| SSD►Speed                 |     450 MB/s     |     520 MB/s     |        -       |     520 MB/s     |     520 MB/s     |     2500 MB/s    |     1040 MB/s    |     2500 MB/s    |
+| HDD►Size                  |         -        |         -        |   500 GB Blue  |     1 TB Red     |     1 TB Red     |     2 TB Red     |         -        |         -        |
+| HDD►Benchmark             |         -        |         -        |       150      |        150       |     150 MB/s     |     300 MB/s     |         -        |         -        |
+| Display►Total Ports       |         2        |         2        |        6       |         6        |         4        |         6        |         2        |         3        |
+| Display►4K                |     1 @ 30 Hz    |     1 @ 30 Hz    |    2 @ 60 Hz   |     2 @ 60 Hz    |     1 @ 60 Hz    |     6 @ 60 Hz    |     1 @ 30 Hz    |     2 @ 60 Hz    |
+| Ubuntu  / Windows 10 (*3) |      Ubuntu      |       Home       |      Home      |       Home       |        Pro       |        Pro       |        Pro       |        Pro       |
+| Extras►Wireless           |        No        |        No        |       No       |        No        |        No        |    802.11 a/c    |        No        |    802.11 a/c    |
+| ViCase Model              |       Value      |       Mini       |      Value     |       Small      |       Mini       |       Mini       |        Alu       |        Alu       |
+| PSU                       |     200W Gold    |     300W Gold    |      200W      |     400W Gold    |     300W Gold    |     300W Gold    |     300W Gold    |     300W Gold    |
+| ViPC Cost                 |   **\$425 US**   |   **\$827 US**   |  **\$617 US**  |   **\$1359 US**  |   **\$1194 US**  |   **\$2086 US**  |   **\$1010 US**  |   **\$1496 US**  |
 
-| Features                  |[ViPC-1][3]|[ViPC-3][4]|[ViPC-750][5]|[ViPC-970][6]|[ViPC-620][7]|[ViPC-1200][8]|[ViPC-6400][9]|[ViPC-6700][10]|
-|---------------------------|:---------:|:---------:|:-----------:|:-----------:|:-----------:|:------------:|:---------:|:----------:|
-| Group                     |    Work   |    Work   |     Game    |    Game     |   Design    |   Design     | Lightning |  Lightning |
-| [Quiet Level][11]         |[silent][12]|[silent][12]|[quieted][14]|[quieted][14]|[quiet][13]|[quiet][13]|[silent][12]|[silent][12]|
-| [Grade][15]     |[industrial][17]|[industrial][17]|[standard][16]|[industrial][17]|[industrial][17]|[industrial][17]|[industrial][17]|[industrial][17]|
-| CPU►Model                 |   A-5350  |  i3-6100  |    A-5350   |  i5-6400    |  i5-6400    |   i7-6700    |  i5-6400  |   i7-6700  |
-| CPU►Clock                 |  2.05 GHz |  3.7 GHz  |  2.05 GHz   |  3.6 GHz    |  3.6 GHz    |   4.0 GHz    |  3.6 GHz  |   4.0 GHz  |
-| CPU►Cores                 |     4     |     2     |      4      |     4       |     4       |      4       |     4     |      4     |
-| CPU►Cooler                |   boxed   |  Cooler-L |    boxed    | Cooler-XL   | Cooler-XL   |  Cooler-XL   | Cooler-XL |  Cooler-XL |
-| Memory                    |  4GB-DDR3 |  8GB-DDR4 |   8GB-DDR3  |  8GB-DDR4   | 16GB-DDR4   |  32GB-DDR4   |  8GB-DDR4 |  16GB-DDR4 |
-| GPU►Model                 | Radeon R3 |   HD 530  |  GTX 750 Ti |  GTX 970    |    K620     |    K1200     |   HD 530  |   HD 530   |
-| GPU►Memory                |   Shared  |   Shared  |  2GB-GDDR5  | 4GB-GDDR5   |  2GB-DDR3   |  4GB-GDDR5   |   Shared  |   Shared   |
-| GPU►CUDA Cores            |     0     |     0     |     640     |    1664     |    384      |     512      |     0     |      0     |
-| SSD►GB                    |   240 GB  |   480 GB  |      -      |   240 GB    |   240 GB    |   512 GB     |   480 GB  |   500 GB   |
-| SSD►Speed                 |  450 MB/s |  520 MB/s |      -      |  520 MB/s   |  520 MB/s   |  2500 MB/s   | 1040 MB/s |  2500 MB/s |
-| HDD►Size                  |     -     |     -     | 500 GB Blue |  1 TB Red   |  1 TB Red   |  2 TB Red    |     -     |      -     |
-| HDD►Benchmark             |     -     |     -     |     150     |    150      |  150 MB/s   |  300 MB/s    |     -     |      -     |
-| Display►Total Ports       |     2     |     2     |      6      |     6       |     4       |      6       |     2     |      3     |
-| Display►4K                | 1 @ 30 Hz | 1 @ 30 Hz |  2 @ 60 Hz  | 2 @ 60 Hz   | 1 @ 60 Hz   |  6 @ 60 Hz   | 1 @ 30 Hz |  2 @ 60 Hz |
-| Ubuntu  / Windows 10 (*3) |   Ubuntu  |    Home   |     Home    |    Home     |    Pro      |     Pro      |    Home   |    Home    |
-| Extras►Wireless           |     No    |     No    |      No     |     No      |     No      | 802.11 a/c   |     No    | 802.11 a/c |
-| ViCase Model              |   Value   |   Mini    |    Value    |   Small     |    Mini     |    Mini      |    Alu    |     Alu    |
-| PSU                       | 200W Gold | 300W Gold | 200W        | 400W Gold   | 300W Gold   |  300W Gold   | 300W Gold | 300W Gold  |
-| ViPC Cost                 | **425**   | **827**   |  **617**    | **1359**    | **1194**    |  **2086**    |  **980**  |  **1466**  |
 
 
 - (\*3) **:** You choose your Pre-Installed OS:
@@ -127,6 +216,10 @@ In 90% of dead PCs it has been the Power Supply, the CPU Cooler or the Hard Disk
 
 
 ## Understanding CPUs
+
+
+## Link not ready yet
+Not ready yet!
 
 
 
