@@ -1,4 +1,5 @@
-# Table of Content
+
+[TOC]
 
 - [A ViPC for every use](#a-vipc-for-every-use)
 - [Specs and Comparison](#specs-and-comparison)
@@ -15,13 +16,18 @@
 
 
 # General Purpose PC
+## Silent, Durable & Friendly
+ViPC-1 and ViPC-3 are virtually [silent][12]. For all intents and purposes they will feel like a fan-less PC, with the benefits of lower cost and increased longevity due to lower PC temperatures. These models are build with [industrial grade][17] parts. You can expect them to last over 10 years, even if you run them 24/7. These are also our most Eco friendly models with only 1W sleep and under 15W at normal operations.
+
+## Designed for Creatives by Creatives
+We are designers, photographers, engineers and IT professions. We wanted a computer that is stylish, small and quiet, yet made of desktop parts. All ViPC come with a Desktop GPU or a free PCIe slot, putting them head and shoulders above common Mini PCs and All-In-One PCs. As designers we demanded more from a computer than to merely function. It also must be a joy to use and nice to look at. For more information, please check out -> ViPC Features ???
 
 
-## ViPC-1
-Very quiet and environmentally friendly budget PC. The 120 GB SSD makes responsive and fast to boot. The Athlon 5350 CPU with integrated graphics is snappy for modern internet browsing, web apps and office applications. In the spirit of a Budget PC it comes with Ubuntu. If however you are more comfortable with Windows you can upgrade to Windows 10 Home full edition for $110 US. Up to 2 Displays allow for smooth multitasking.
+## ViPC-1: Budget Workhorse
+The ideal general purpose PC: Silent, durable, low power consumption, good looking and a joy to use. In the spirit of a Budget PC it comes with Ubuntu. If however you are more comfortable with Windows you can upgrade to Windows 10 Home full edition for $110 US. Support for up to 2 Displays allows for smooth multitasking.
 
-## ViPC-3
-High quality and super silent work horse. Made from industrial grade components it is designed for heavy duty work. The latest i3 Gen 6 Skylake is very fast, especially in combination with a 250 GB SSD and 8 GB DDR4 RAM. The i3 packs enough punch for common work including consumer Video Editing. Up to 2 Displays allow for smooth multitasking.
+## ViPC-3: Efficient Power House
+All the goodness of ViPC-1 with the added power of an i3-6300 Skylake, 8 GB DDR4 and 0.5 TB SSD. This is a very powerful machine that will work smooth even through tasks such as 4K Video Editing, swift media file conversion, etc ... 
 
 
 | Features            | [ViPC-1][3] | [ViPC-3][4] |
@@ -36,6 +42,7 @@ High quality and super silent work horse. Made from industrial grade components 
 | Display►Total Ports |      2      |      2      |
 | Display►4K          |  1 @ 30 Hz  |  1 @ 30 Hz  |
 | Operating System    |    Ubuntu   | Win 10 Home |
+| ViCase Model / Size | Value - 6L  | Mini - 6 L  |
 | ViPC Cost           |   **425**   |   **827**   |
 
 [3]: #vipc-1 "Very quiet and environmentally friendly budget PC"
@@ -119,8 +126,7 @@ Made of standard PC components. We chose good quality parts. Yet they are standa
 In 90% of dead PCs it has been the Power Supply, the CPU Cooler or the Hard Disk that caused the problem. In an Industrial Grade ViPC we have selected these parts where the manufacturer rates expected failure after 10 years, even when used 24/7. All ViPC are Industrial Grade with the only exception of the Budget Gaming PC.
 
 
-
-
+## Understanding CPUs
 
 
 
