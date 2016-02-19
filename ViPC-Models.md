@@ -7,13 +7,25 @@
 
 
 # A ViPC for every use
+## Proposal 1
 - CPU Demanding
    - [General Purpose](#general-purpose-pc)
-   - [Extreme Apps](#extreme-apps) (Data Base Server, Virtualization, Solidworks, ...)
+   - [Creative](#creative)
 - GPU Demanding
    - [Gaming](#gaming)
-   - [Design](#design)
+   - [Creative Design](#creative-design)
 
+## Proposal 2
+- [Modular Advantage](modular-advantage)
+- Modular PC
+   - [General Purpose](#general-purpose-pc)
+   - [Gaming](#gaming)
+- Modular Workstation
+   - [Creative](#creative)
+   - [Creative Quadro](#creative-design)
+
+
+# Modular Advantage
 
 # General Purpose PC
 ## Silent, Durable & Friendly
@@ -50,7 +62,7 @@ All the goodness of ViPC-1 with the added power of an i3-6300 Skylake, 8 GB DDR4
 [4]: #vipc-3 "High quality and super silent work horse. Made from industrial grade components."
 
 
-# Extreme Apps
+# Creative
 
 ## Extremely Creative
 These power workstations will slice through demanding creative work, such as [Photo Editing in Lightroom](#link-not-ready-yet) ???, [Data Base development](#link-not-ready-yet) ???, [Developer Machine with Virtualization](#link-not-ready-yet) ???, [4K Video Editing in Lightworks](#link-not-ready-yet) ???, [Design or Photo Rendering in Solidworks](#link-not-ready-yet) ???. You will be hard pressed to find a ready build workstation with this kind of CPU and SSD performance in the same price bracket. With only 6L size this powerhouse fits into your briefcase to bring it where you need it! Because they are built without HDD and GPU cards in combination with our magic ViCase three chamber airflow design they are virtually silent. Once you worked with a silent PC for one day you will never go back to a regular PC! If you do need HDD and GPU check out our [ViPC Design](#design) product line.
@@ -77,14 +89,16 @@ We are designers, photographers, engineers, IT professions and Gamer. We wanted 
 
 
 # Gaming
+
+## Designed for Gamer by Gamer
+We are hardcore gamer by heart. And it does not hurt that we are designer and engineers too! We wanted a game computer that is stylish, small, quiet, cost efficient and portable! Yet made of desktop parts for the obvious reason of best price to performance ratio! And we wanted our Game PC to look bad ass and make our friends green with envy!  With a size similar to an XBox it is easy to bring it to your friends or simply to the living room for a gaming session full of fun. And it is a very serious PC too! For more of its killer features → [ViPC Features](#link-not-ready-yet) ??? & [Modular PC Computing](#link-not-ready-yet) ???
+
 ## ViPC-750, the Console Killer
 ViPC-750 is the logical step up to a console. It features the same small size and portability, but is even more quiet and cooler looking! At fist \$600 US will look 50 % more expensive than a console. But when factoring in that you no longer need a yearly subscription of \$60 US to play your MMO games. And on top of it you enjoy increadible savings when buying your games on Steam with their up to 85% discounts on their frequent sales events. Suddenly ViPC-750 will look like a good deal when compared to a console. And then look at what you get more: The GTX 750 Ti is renowned to deliver a marked up game play experience over console. ViPC-750 comes with a quad core CPU, meaning all high end titles of Steam will play. And you can add lots of extra fun with mods. Of course you get a fully functional and powerful PC too! Ah, and power gamer prefer the precise control of a game mouse over the console's game pad.
 
 ## ViPC-950, the High End Game PC
 The GTX 950 is unarguably the sweet spot GPU card for the High-End Gaming PC! The ViPC-950 PC comes with it and delivers everything else for a sweet gaming experience: A 240 GB fast SSD, 1 TB disk with lots of space, a fast Quad Core i5 and Windows 10. Spec wise ViPC-950 is like any other High End Game PC. Bit ViCase-750 is second to none to do all this in a 9L case, a similar size and even more portable and quiet than an XBox. Read on in the next chapter how ViPC-950 comes with a killer design that will take your breath away and opens new game experiences to you:
 
-## Designed for Gamer by Gamer
-We are hardcore gamer by heart. And it does not hurt that we are also designer and engineers too! We wanted a game computer that is stylish, small, quiet, cost efficient and portable! Yet made of desktop parts for the obvious reason of best price to performance ratio! And we wanted our Game PC to look bad ass and make our friends green with envy!  With a size similar to an XBox it is easy to bring it to your friends or simply to the living room for a games session full of fun. And it is a very serious PC too! For more of its killer features → [ViPC Features](#link-not-ready-yet) ??? & [Modular PC Computing](#link-not-ready-yet) ???
 
 
 ## Comparison
@@ -109,7 +123,7 @@ We are hardcore gamer by heart. And it does not hurt that we are also designer a
 | ViPC Cost           |   **617 USD**  |  **1359 USD**    |
 
 
-# Design
+# Creative Design
 
 ## Designed for Creatives by Creatives
 We are designers, photographers, engineers, IT professions and Gamer. We wanted a computer that is stylish, small, quiet and portable! Yet made of desktop parts. All ViPC come with a Desktop GPU or a free PCIe slot, putting them head and shoulders above common Mini PCs and All-In-One PCs. As designers we demanded more from a computer than to merely function. It also must be a joy to use, nice to look at and streamline working in a creative team. For more information, please check out → [ViPC Features](#link-not-ready-yet) ??? & [Modular PC Computing](#link-not-ready-yet) ???
