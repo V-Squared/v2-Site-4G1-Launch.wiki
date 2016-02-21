@@ -12,7 +12,7 @@
 # A ViPC for every use
 ## ViPC Families
 - [Modular PC](#modular-pc)
-   - [General Purpose](#general-purpose-vipc) Budget PC & Personal Workstation
+   - [General Purpose](#general-purpose-vipc) Budget PC & Budget Workstation
    - [Gaming](#gaming-vipc): Console Killer & High End Gaming PC
    - [Theater & Audio](#theater-audio-vipc): Luxury CD / BluRay Player & Artist PC 
 - [Modular Workstation](#modular-workstation)
@@ -72,7 +72,8 @@
 ## General Purpose ViPC
 ### Silent, Durable & Friendly
 ViPC-1 and ViPC-3 are virtually [silent][12]. For all intents and purposes they will feel like a fan-less PC, with the benefits of lower cost and increased longevity due to lower PC temperatures. 
-&nbsp;&nbsp;&nbsp;These models are build with [industrial grade][17] parts. You can expect them to last over 10 years, even if you run them 24/7. These are also our most Eco friendly models with only 1W sleep and under 15W at normal operations. Like all ViPC they came with a lot of features that make it a joy to use. E.g. you can convert your Display with ViPC to an All-In-One Computer. Follow the link for many more → [ViPC Features](#link-not-ready-yet) ??? & [Modular PC Computing](#link-not-ready-yet) ???
+
+&nbsp;&nbsp;&nbsp;These models are build with [industrial grade][17] parts. You can expect them to last over 10 years, even if you run them 24/7. These are also our most Eco friendly models with only 1W sleep and under 15W at normal operations. Like all ViPC they come with a lot of features that make it a joy to use. E.g. you can convert your Display with ViPC to an All-In-One Computer. Follow the link for many more → [ViPC Features](#link-not-ready-yet) ??? & [Modular PC Computing](#link-not-ready-yet) ???
 
 ### ViPC-1: Budget PC
 **Cost efficient general purpose PC:** Silent, durable, low power consumption, good looking and a joy to use. Thanks to its big SSD and Quad Core CPU it is very snappy for common PC tasks. In the spirit of a Budget PC it comes with Ubuntu. If however you are more comfortable with Windows you can upgrade to Windows 10 Home full edition for $110 US. Support for up to 2 Displays allows for smooth multitasking.
@@ -106,17 +107,24 @@ ViPC-1 and ViPC-3 are virtually [silent][12]. For all intents and purposes they 
 
 ### Designed for Gamer by Gamer
 We are hardcore gamer by heart. And it does not hurt that we are designer and engineers too! We wanted a game computer that is stylish, small, quiet, cost efficient and portable! Yet made of desktop parts for the obvious reason of best price to performance ratio! 
+
 &nbsp;&nbsp;&nbsp; And we wanted our Game PC to look bad ass and make our friends green with envy!  With a size similar to an XBox it is easy to bring it to your friends or simply to the living room for a gaming session with family & friends. 
+
 &nbsp;&nbsp;&nbsp; And it is a very serious full PC too! For more of its killer features → [ViPC Features](#link-not-ready-yet) ??? & [Modular PC Computing](#link-not-ready-yet) ???
 
 ### ViPC-750, the Console Killer
-ViPC-750 is a dramatic step up to a console. It features the same small size and portability, but is even more quiet and cooler looking! 
-&nbsp;&nbsp;&nbsp; At first \$600 US will look 50 % more expensive than a console. But factor in that you no longer need a yearly subscription of \$60 US to play your MMO games. And on top of it you enjoy increadible savings when buying your games on Steam during one of their frequent sales, which offer savings of of up to 85% discounts. Suddenly ViPC-750 will look like a good deal when compared to a console. 
-&nbsp;&nbsp;&nbsp; And then look at what you get more: • **The GTX 750 Ti** is renowned to deliver a marked up game play experience over console. • **The quad core CPU** lets you play all high end titles of Steam. • **Modding** add lots of extra content and fun to your favorite games. •**Mouse Game Control** is preferred by power gamer of the game pad due to its more precise control • **A fully functional PC** is another important bonus too!
+**ViPC-750 is a dramatic step up to a console:** This is accomplished by 4 improvements: **1) The GTX 750 Ti** is renowned to deliver better graphics and faster fps over console. **2) The quad core CPU** lets you play all titles of Steam including strategy games and high end games. **3) Modding** adds lots of extra content and fun to your favorite games. **4) Mouse Game Control** is preferred by power gamer over the game pad due to its precise control.
 
-### ViPC-950, the High End Game PC
-The GTX 950 is unarguably the sweet spot GPU card for the High-End Gaming PC! The ViPC-950 PC comes with it and delivers everything else for a sweet gaming experience: A 240 GB fast SSD, 1 TB disk with lots of space, a fast Quad Core i5 and Windows 10. Spec wise ViPC-950 is like any other High End Game PC.
-&nbsp;&nbsp;&nbsp; But ViCase-750 is second to none to do all this in a small case of similar size and even more portable and quiet than an XBox. Or allows you to convert your Display with ViPC to an All-On-One Game PC with a Desktop GTX 750.
+**Cost savings over Console:** A Game PC offers three significant cost savings over a console: **1) No subscription** Consoles need a 60 USD yearly subscription to play MMO (Massive Multiplayer Online Games) or MOBA (Multi Player Online Battle Arena), instead PC games simply use your existing internet connection at no extra cost. **2) Steam Discounts:** typically range from 50% to 85% and are offered frequently. **3) A fully functional PC** saves you to buy another PC for your computer needs!
+
+**Cool Design:** ViPC-750 looks cool. It comes with programmable RGB lights that will make your friends green with envy. And you even can turn your Display into a Monster Gaming All-In-One computer.
+
+
+
+### ViPC-970, the High End Game PC
+The GTX 970 is unarguably the sweet spot GPU card for the High-End Gaming PC! The ViPC-950 comes with it and delivers everything else for a sweet gaming experience: A 240 GB fast SSD, 1 TB disk with lots of space, a fast Quad Core i5 and Windows 10. Only considering the specs ViPC-970 is like any other High End Game PC.
+
+&nbsp;&nbsp;&nbsp; But it is second to none to do all this in a small case of similar size and even more portable and quiet than an XBox. Or allows you to convert your Display with ViPC to an All-On-One Game PC
 
 
 ### Comparison
@@ -144,15 +152,18 @@ The GTX 950 is unarguably the sweet spot GPU card for the High-End Gaming PC! Th
 ## Theater & Audio ViPC
 |       [ViPC-Theater][??]     |      [ViPC-BluRay][??]      |    [ViPC-Audiophile][??]  |      [ViPC-Artist][??]     |
 |:----------------------------:|:---------------------------:|:-------------------------:|:--------------------------:|
-| Quality Home Theater PC      | BlueRay Home Theater PC     |  High End Audio & Theater | Audio Recording and Mixing |
+| Quality Home Theater PC      | BlueRay Home Theater PC     |High End Audio & Theater PC| Audio Recording and Mixing PC|
 
 ### Time to upgrade your Living Room!
 Do you still have a CD / DVD or BluRay player? Then you are missing out! You know the comfort of iTunes or Windows Media Center. No changing of CDs, all controls are at your fingertips. ViPC marries this with 0dB noise, ultra low power consumption, good looks and all the features that you are used to from your appliance.
+
 &nbsp;&nbsp;&nbsp;We have installed and configured everything. All you need to do is unbox ViPC, plug in the cables and you are ready to enjoy. If you know how to use a PC you know how to use ViPC! You can expand it too! This is a modular standard PC build from Desktop Parts. 
+
 &nbsp;&nbsp;&nbsp;For more of its killer features → [ViPC Features](#link-not-ready-yet) ??? & [Modular PC Computing](#link-not-ready-yet) ???
 
 ### ViPC-Theater
 **Quality Home Theater PC:** Quality Home Theater PC. Elegant and timeless in its design. Carved from Solid Aircraft Aluminum, sandblasted and anodized for a luxurious finished. 
+
 &nbsp;&nbsp;&nbsp;The 0dB cooling system is quieter than the human hearing threshold, yet it cools your Home Theater PC to keep it alive for decades to come. Its High Quality Sound Card including a pro headset amplifier allows you to retire your CD player with no regrets. Complete with Optical Drive & Remote Control. The Ubuntu Home Theater OS is intuitive to use. Finally it comes with 4K TV support.
 
 ### ViPC-BluRay
@@ -160,11 +171,13 @@ Do you still have a CD / DVD or BluRay player? Then you are missing out! You kno
 
 ### ViPC-Audiophile
 **Audiophile Sound upgrade to Luxury Home Theater PC:** The ViPC-Audiophile PC comes with with the [Asus Xonar DG][??] Audio Card. It gives you 124 dBA Signal to Noise with its Burr Brown DAC. It will most likely be a serious upgrade to you High End CD Player. The 600 Ohm Studio Headset drivers are very serious too! 
+
 &nbsp;&nbsp;&nbsp;It even comes with a massive Aluminum Volume Knob. The portable 8" IPS Display is a luxury Appliance Display second to none. It even doubles as a luxury wireless remote control.
 
 
 ### ViPC-Artist
 **The Audio PC for the recording and mixing artist:** What sets it apart from any other PC is it's 0dB noise: You can enjoy the convenience of sitting in front of your PC to record directly into your audio editing app without recording the PC's fan noise. 
+
 &nbsp;&nbsp;&nbsp;ViPC-Artist has an empty full height double bracket PCI Express Slot, so you can add any Audio Card with break out brackets, including a Thunderbolt Port. With 8 GB of RAM and 480 GB of SSD you have enough memory to work uncompressed.
 
 ### Comparison
@@ -176,7 +189,7 @@ Do you still have a CD / DVD or BluRay player? Then you are missing out! You kno
 |           Sound Card |         [Asus Xonar DG][??]        |         [Asus Xonar DG][??]        |     [Creative Blaster ZXR][??]     |    [free PCIe Express Slot][??]    |
 |Signal to Noise Ratio |               105 dBA              |               105 dBA              |               124 dBA              |                  —                 |
 |        Optical Drive |              CD + DVD              |          CD + DVD + BluRay         |          CD + DVD + BluRay         |                  —                 |
-|               Remote |               Remote               |           Remote & Tablet          |           Remote & Tablet          |               Remote               |
+|               Remote |            Classic Remote          |    7" Touch Screen Remote          |  8" Touch Screen Remote            |             Classic Remote         |
 |      [PCIe Slot][??] | [Low Profile – Double Bracket][??] | [Low Profile – Double Bracket][??] | [Full Height – Double Bracket][??] | [Full Height – Double Bracket][??] |
 |               SSD►GB |               240 GB               |               240 GB               |               240 GB               |               480 GB               |
 |            SSD►Speed |              520 MB/s              |              520 MB/s              |              520 MB/s              |              520 MB/s              |
@@ -190,66 +203,44 @@ Do you still have a CD / DVD or BluRay player? Then you are missing out! You kno
 
 # Modular Workstation
 
-## Silent ViPC
+## Extremely Creative
+A faster workstation keeps you in the zone, less time spend waiting, more time utilized in creation. It make you more creative. These power workstations will slice through demanding creative work, such as *Photo Editing in Lightroom*, *Data Base development*, Web Web / App Developer Machine with Virtualization, *4K Video Editing in Lightworks or Premiere*, *Design or Photo Rendering in Solidworks*, and cohorts. You will be hard pressed to find a ready build workstation with this kind of performance in the same price bracket. With only 6L size these powerhouses fit into your briefcase to bring it with you! 
 
-### Extremely Creative
-These power workstations will slice through demanding creative work, such as [Photo Editing in Lightroom](#link-not-ready-yet) ???, [Data Base development](#link-not-ready-yet) ???, [Developer Machine with Virtualization](#link-not-ready-yet) ???, [4K Video Editing in Lightworks](#link-not-ready-yet) ???, [Design or Photo Rendering in Solidworks](#link-not-ready-yet) ???. You will be hard pressed to find a ready build workstation with this kind of CPU and SSD performance in the same price bracket. With only 6L size this powerhouse fits into your briefcase to bring it where you need it! Because they are built without HDD and GPU cards in combination with our magic ViCase three chamber airflow design they are virtually silent. Once you worked with a silent PC for one day you will never go back to a regular PC! If you do need HDD and GPU check out our [ViPC Design](#design) product line.
-
-### Designed for Creatives by Creatives
+## Designed for Creatives by Creatives
 We are designers, photographers, engineers, IT professions and Gamer. We wanted a computer that is stylish, small, quiet and portable! Yet made of desktop parts. All ViPC come with a Desktop GPU or a free PCIe slot, putting them head and shoulders above common Mini PCs and All-In-One PCs. As designers we demanded more from a computer than to merely function. It also must be a joy to use, nice to look at and streamline working in a creative team. For more information, please check out → [ViPC Features](#link-not-ready-yet) ??? & [Modular PC Computing](#link-not-ready-yet) ???
 
-### Comparison
-|&nbsp;               |  [ViPC-6400][9]  |  [ViPC-6700][10] |
-|---------------------|:----------------:|:----------------:|
-| [Quiet Level][11]   |   [silent][12]   |   [silent][12]   |
-| [Grade][15]         | [industrial][17] | [industrial][17] |
-| CPU►Model           |      i5-6400     |      i7-6700     |
-| CPU►Clock           |      3.6 GHz     |      4.0 GHz     |
-| Memory              |     8GB-DDR4     |     16GB-DDR4    |
-| GPU►Model           |      HD 530      |      HD 530      |
-| SSD►GB              |      480 GB      |      500 GB      |
-| SSD►Speed           |     1040 MB/s    |     2500 MB/s    |
-| Display►Total Ports |         2        |         3        |
-| Display►4K          |     1 @ 30 Hz    |     2 @ 60 Hz    |
-| Windows 10 Version  |       Home       |       Home       |
-| Extras►Wireless     |        No        |    802.11 a/c    |
-| ViPC Cost           |  **980 USD**     | **1466 USD**     |
+## 3 Modular Workstation Classes
+- [Silent](#silent-vipc): i5 / i7 + Turbo SSD
+- [GPU](#quadro-vipc):  i5 / i7 + Turbo SSD + Desktop GPU
+- [Tera](#tera-vipc): i5 / i7 + Turbo SSD + Desktop GPU + RAID HDD
+
+## Comparison
+
+|   &nbsp;            |  [ViPC-6400][9]  |  [ViPC-6700][10] |   [ViPC-620][7]  | [ViPC-970-W][??] |  [ViPC-1200][8]  | [ViPC-620-T][??] | [ViPC-1200-T][??] |
+|--------------------:|:----------------:|:----------------:|:----------------:|:----------------:|:----------------:|:----------------:|:-----------------:|
+|   Workstation Class |      Silent      |      Silent      |        GPU       |        GPU       |        GPU       |       Tera       |        Tera       |
+|   [Quiet Level][11] |   [silent][12]   |   [silent][12]   |    [quiet][13]   |   [quieted][14]  |    [quiet][13]   |    [quiet][13]   |    [quiet][13]    |
+|         [Grade][15] | [industrial][17] | [industrial][17] | [industrial][17] | [industrial][17] | [industrial][17] | [industrial][17] |  [industrial][17] |
+|           CPU►Model |      i5-6400     |      i7-6700     |      i5-6400     |      i5-6400     |      i7-6700     |      i5-6400     |      i7-6700      |
+|           CPU►Clock |      3.6 GHz     |      4.0 GHz     |      3.6 GHz     |      3.6 GHz     |      4.0 GHz     |      3.6 GHz     |      4.0 GHz      |
+|              Memory |     8GB-DDR4     |     16GB-DDR4    |     16GB-DDR4    |     16GB-DDR4    |     32GB-DDR4    |     16GB-DDR4    |     32GB-DDR4     |
+|              SSD►GB |      480 GB      |      512 GB      |      480 GB      |      480 GB      |      512 GB      |      480 GB      |       512 GB      |
+|           SSD►Speed |     1040 MB/s    |     2500 MB/s    |     1040 MB/s    |    1040 MB/s     |     2500 MB/s    |     1040 MB/s    |     2500 MB/s     |
+| Display►Total Ports |         2        |         3        |         4        |         6        |         6        |         4        |         6         |
+|          Display►4K |     1 @ 30 Hz    |     2 @ 60 Hz    |     1 @ 60 Hz    |     2 @ 60 Hz    |     6 @ 60 Hz    |     1 @ 60 Hz    |     6 @ 60 Hz     |
+|     Extras►Wireless |        No        |    802.11 a/c    |        No        |        No        |    802.11 a/c    |        No        |     802.11 a/c    |
+|           GPU►Model |      HD 530      |      HD 530      |    Quadro K620   |      GTX 970     |   Quadro K1200   |    Quadro K620   |    Quadro K1200   |
+|          GPU►Memory |      shared      |      shared      |     2GB-DDR3     |     4GB-GDDR5    |     4GB-GDDR5    |     2GB-DDR3     |     4GB-GDDR5     |
+|      GPU►CUDA Cores |         —        |         —        |        384       |       1664       |        512       |        384       |        512        |
+|            HDD►Size |         —        |         —        |         —        |         —        |         —        |     2 TB Red     |      2 TB Red     |
+|       HDD►Benchmark |         —        |         —        |         —        |         —        |         —        |     300 MB/s     |      300 MB/s     |
+|           ViPC Cost |   **1010 USD**   |   **1496 USD**   |   **1160 USD**   |   **1310 USD**   |   **1946 USD**   |   **1264 USD**   |    **2086 USD**   |
 
 
 
 
-## Quadro ViPC
-
-### Designed for Creatives by Creatives
-We are designers, photographers, engineers, IT professions and Gamer. We wanted a computer that is stylish, small, quiet and portable! Yet made of desktop parts. All ViPC come with a Desktop GPU or a free PCIe slot, putting them head and shoulders above common Mini PCs and All-In-One PCs. As designers we demanded more from a computer than to merely function. It also must be a joy to use, nice to look at and streamline working in a creative team. For more information, please check out → [ViPC Features](#link-not-ready-yet) ??? & [Modular PC Computing](#link-not-ready-yet) ???
-
-### Comparison
-| &nbsp;              |   [ViPC-620][7]  |  [ViPC-1200][8]  |
-|---------------------|:----------------:|:----------------:|
-| [Quiet Level][11]   |    [quiet][13]   |    [quiet][13]   |
-| [Grade][15]         | [industrial][17] | [industrial][17] |
-| CPU►Model           |      i5-6400     |      i7-6700     |
-| CPU►Clock           |      3.6 GHz     |      4.0 GHz     |
-| Memory              |     16GB-DDR4    |     32GB-DDR4    |
-| GPU►Model           |       K620       |       K1200      |
-| GPU►Memory          |     2GB-DDR3     |     4GB-GDDR5    |
-| GPU►CUDA Cores      |        384       |        512       |
-| SSD►GB              |      240 GB      |      512 GB      |
-| SSD►Speed           |     520 MB/s     |     2500 MB/s    |
-| HDD►Size            |     1 TB Red     |     2 TB Red     |
-| HDD►Benchmark       |     150 MB/s     |     300 MB/s     |
-| Display►Total Ports |         4        |         6        |
-| Display►4K          |     1 @ 60 Hz    |     6 @ 60 Hz    |
-| Windows 10 Version  |        Pro       |        Pro       |
-| Extras►Wireless     |        No        |    802.11 a/c    |
-| ViCase Model        |       Mini       |       Mini       |
-| ViPC Cost           |  **1194 USD**    |  **2086 USD**    |
-
-
-## Tera ViPC
-
-
-
+-------------------
+Table below to be moved to building Article
 
 
 # Specs and Comparison
@@ -284,6 +275,11 @@ We are designers, photographers, engineers, IT professions and Gamer. We wanted 
    1. **Home:** Windows® Home, Full Edition with support, 64-Bit is included in price. Discount $110 US for Ubuntu.
    2. **Pro:** Windows® Pro, Full Edition with support, 64-Bit is included in price. Discount $140 US for Ubuntu.
    2. **Ubuntu** Linux Ubuntu
+
+Table above to be moved to building Article
+
+------------------
+
 
 
 [5]: #vipc-750 "Very affordable Mid Level PC gaming, delivering a marked step up from consoles"
@@ -377,7 +373,20 @@ A set of security and manageability capabilities built into the processor aimed 
 ### 60Hz Refresh Rate
 
 # Operating System
+![](http://citrusengine.com/wp-content/uploads/2012/11/reach.png)
+All Operating System comes in two parts:
+
+1. Visible
+2. Invisible
+
+## Visible Part: User Interface
+![](http://assets.sbnation.com/assets/1143810/screenshot-20120528-193953-555px.jpg)
+What you use to start your applications or open your files or media on your Computer.
+
+## Invisible Part: Services
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Operating_system_placement.svg/250px-Operating_system_placement.svg.png)
+What your applications use to access the hardware of your PC.
 
 # Ubuntu
 ## Based on Linux
