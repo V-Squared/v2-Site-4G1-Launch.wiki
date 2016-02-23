@@ -11,28 +11,32 @@
 
 # A ViPC for every use
 ## ViPC Families
-- [Modular PC](#modular-pc)
-   - [General Purpose](#general-purpose-vipc) Budget PC & Budget Workstation
+- [Personal Computer](#personal-computer)
+   - [General Purpose](#general-purpose-vipc) Personal Computer
    - [Gaming](#gaming-vipc): Console Killer & High End Gaming PC
    - [Theater & Audio](#theater-audio-vipc): Luxury CD / BluRay Player & Artist PC 
-- [Modular Workstation](#modular-workstation)
-   - [Silent](#silent-vipc): i5 / i7 + Turbo SSD
-   - [Quadro](#quadro-vipc):  i5 / i7 + Turbo SSD + nVidia Quadro GPU
-   - [Tera](#tera-vipc): i5 / i7 + Turbo SSD + Quadro GPU + RAID HDD
+- [Personal Workstation](#personal-workstation)
+   - [Silent](#silent-vipc): i3 + SSD
+   - [Quadro](#quadro-vipc):  i5 + SSD + Quadro GPU
+   - [Tera](#tera-vipc): i5 + SSD + Quadro GPU + HDD
+- [Pro Workstation](#pro-workstation)
+   - [Silent](#silent-vipc): i5 / i7 + NVME SSD
+   - [GPU](#quadro-vipc):  i5 / i7 + NVME SSD + GPU Add In Card
+   - [Tera](#tera-vipc): i5 / i7 + NVME SSD + GPU Add In Card + RAID HDD
 
-## PC vs Workstations
-|           &nbsp;  |           [PC][1]           |       [Workstation][2]           |
-|------------------:|:----------------------------:|:-------------------------------:|
-|  [Operating System][39] |[Ubuntu][38] / [Windows 10 Home][19]|[Windows 10 Pro][20]          |
-|         [CPU][21] |   [Desktop CPU][34]    |[Virtualization][35], [Turbo Boost][36], [vPro][37]|
-|       [Disks][22] |            no [RAID][40]     |           [RAID][40]            |
-|         [RAM][23] |       4 ... 8 GB             |           8 ... 32 GB           |
-|         [GPU][24] | [Integrated][25] / [GTX][26] | [Integrated][25] / [Quadro][27] |
-|     [Hyper-V][28] |              No              |              Yes                |
-|   [Bitlocker][29] |              No              |              Yes                |
-| [Domain Join][30] |              No              |              Yes                |
-| [Business Experience][31] |     No               |              Yes                |
-| [4K Displays][32] |          [30 Hz][??]         |          [60 Hz][??]            |
+## Computer vs Workstation
+
+|          &nbsp;           |        [Personal Computer][1]        |      [Personal Workstation][41]      |                 [Pro Workstation][2]                |
+|--------------------------:|:------------------------------------:|:------------------------------------:|:---------------------------------------------------:|
+|    [Operating System][39] | [Ubuntu][38] / [Windows 10 Home][19] |         [Windows 10 Home][19]        |                 [Windows 10 Pro][20]                |
+|                 [CPU][21] |           [Desktop CPU][34]          | [Desktop CPU][34], [Turbo Boost][36] | [Virtualization][35], [Turbo Boost][36], [vPro][37] |
+|                 [SSD][22] |            [2.5”-SATA][40]           |            [2.5”-SATA][40]           |                    [M.2-NVME][43]                   |
+|                 [HDD][??] |          [2.5”-SATA][40]             |            [2.5”-SATA][40]           |                   [2.5”-RAID][44]                   |
+|                 [RAM][23] |              4 ... 8 GB              |              8 ... 32 GB             |                     8 ... 32 GB                     |
+|                 [GPU][24] |     [Integrated][25] / [GTX][26]     |     [Integrated][25] / [GTX][26]     | [Integrated][25] / [GTX][26] / [Quadro][27]         |
+| [Business Experience][31] |                  No                  |                  No                  |                         Yes                         |
+|         [4K Displays][32] |              [30 Hz][??]             |              [60 Hz][??]             |                     [60 Hz][??]                     |
+
 
 [??]: #link-not-ready-yet "Tool tip and Link not ready yet"
 [1]: #pc-computer "Computer for General Purpose Applications"
@@ -41,15 +45,12 @@
 [19]: #windows-10-home "Optimized for General Purpose Use, Gaming and Home Theater. The core experience is a marked improvement over Windows 7 and 8. We use it on most PCs as it provides the best User Experience"
 [20]: #windows-10-pro "Optimized for Professionals and Business. Same Core Experience with added enhancements in security, maintainability and virtualization. We use it on all ViPC Workstations."
 [21]: #cpu "We took great care to optimize the the CPU model for your ViPC for best balance in features and performance"
-[22]: #disks 
+[22]: #SSD  
 [23]: #ram
 [24]: #gpu
 [25]: #integrated-gpu
 [26]: #nvidia-gtx-cards
 [27]: #nvidia-quadro-cards
-[28]: #hyper-v "Run several Virtual PCs on one Workstation: 1) Linux in a Window 2) Increased Safety 3) Speed up Software / Web / Data Base Development. Click for more ..."
-[29]: #bitlocker
-[30]: #domain-join 
 [31]: #business-experience
 [32]: #4k-displays
 [34]: #desktop-cpu "Desktop CPUs deliver more performance at a lower price versus Mobile CPUs. All ViPC come with Desktop CPUs."
@@ -59,6 +60,11 @@
 [38]: #ubuntu "Open Source Operating System with very intuitive User Interface and good technical support. User experience is very similar to Windows. We use it on Budget PCs due to its cost advantage. Click for more ..."
 [39]: #operating-system "What you use to start your applications or open your files or media on your Computer"
 [40]: #raid "Operating several Disks in parallel to increase performance"
+[41]: #personal-workstation
+[42]: #2-5-inch-sata
+[43]: #m-2-nvme
+[44]: #2-5-inch-raid
+
 
 
 
@@ -67,7 +73,7 @@
 
 ## Modular PC Advantage
 
-# Modular PC
+# Personal Computer
 
 ## General Purpose ViPC
 ### Silent, Durable & Friendly
@@ -79,7 +85,7 @@ ViPC-1 and ViPC-3 are virtually [silent][12]. For all intents and purposes they 
 **Cost efficient general purpose PC:** Silent, durable, low power consumption, good looking and a joy to use. Thanks to its big SSD and Quad Core CPU it is very snappy for common PC tasks. In the spirit of a Budget PC it comes with Ubuntu. If however you are more comfortable with Windows you can upgrade to Windows 10 Home full edition for $110 US. Support for up to 2 Displays allows for smooth multitasking.
 
 ### ViPC-3: Budget Workstation
-**Cost efficient Workstation:** Run demanding apps, such as Photoshop, Lightroom, Lightworks, Premiere, Solidworks, Blender and cohorts swiftly. Half TB of striped SSD lets this PC punch way above its price. 8 GB DDR4 gives another push. Lastly the **Desktop i3-6300 Skylake** is very fast, easily outperforming a **Mobile i5** found in common Mini PC and All-In-One PCs / Workstations. We did all our Video Editing and lots of our Solidworks on a workstation just like this one. As your needs and your funding grows you can upgrade this ViPC easily, say with an i7 and a Quadro GPU card. Check out → [Modular Workstation](#modular-workstation)
+**Cost efficient Workstation:** Run demanding apps, such as Photoshop, Lightroom, Lightworks, Premiere, Solidworks, Blender and cohorts swiftly. Half TB of striped SSD lets this PC punch way above its price. 8 GB DDR4 gives another push. Lastly the **Desktop i3-6300 Skylake** is very fast, easily outperforming a **Mobile i5** found in common Mini PC and All-In-One PCs / Workstations. We did all our Video Editing and lots of our Solidworks on a workstation just like this one. As your needs and your funding grows you can upgrade this ViPC easily, say with an i7 and a Quadro GPU card. Check out → [Pro Workstation](#pro-workstation)
 
 ### Comparison
 
@@ -201,40 +207,46 @@ Do you still have a CD / DVD or BluRay player? Then you are missing out! You kno
 |            ViPC Cost |             **480 USD**            |             **690 USD**            |             **990 USD**            |             **690 USD**            |
 
 
-# Modular Workstation
+
+# Personal Workstation
+
+
+# Pro Workstation
 
 ## Extremely Creative
 A faster workstation keeps you in the zone, less time spend waiting, more time utilized in creation. It make you more creative. These power workstations will slice through demanding creative work, such as *Photo Editing in Lightroom*, *Data Base development*, Web Web / App Developer Machine with Virtualization, *4K Video Editing in Lightworks or Premiere*, *Design or Photo Rendering in Solidworks*, and cohorts. You will be hard pressed to find a ready build workstation with this kind of performance in the same price bracket. With only 6L size these powerhouses fit into your briefcase to bring it with you! 
+
+[industrial][17]-[Grade][15]
 
 ## Designed for Creatives by Creatives
 We are designers, photographers, engineers, IT professions and Gamer. We wanted a computer that is stylish, small, quiet and portable! Yet made of desktop parts. All ViPC come with a Desktop GPU or a free PCIe slot, putting them head and shoulders above common Mini PCs and All-In-One PCs. As designers we demanded more from a computer than to merely function. It also must be a joy to use, nice to look at and streamline working in a creative team. For more information, please check out → [ViPC Features](#link-not-ready-yet) ??? & [Modular PC Computing](#link-not-ready-yet) ???
 
 ## 3 Modular Workstation Classes
 - [Silent](#silent-vipc): i5 / i7 + Turbo SSD
-- [GPU](#quadro-vipc):  i5 / i7 + Turbo SSD + Desktop GPU
+- [GPU](#gpu-vipc):  i5 / i7 + Turbo SSD + Desktop GPU
 - [Tera](#tera-vipc): i5 / i7 + Turbo SSD + Desktop GPU + RAID HDD
 
 ## Comparison
 
-|   &nbsp;            |  [ViPC-6400][9]  |  [ViPC-6700][10] |   [ViPC-620][7]  | [ViPC-970-W][??] |  [ViPC-1200][8]  | [ViPC-620-T][??] | [ViPC-1200-T][??] |
-|--------------------:|:----------------:|:----------------:|:----------------:|:----------------:|:----------------:|:----------------:|:-----------------:|
-|   Workstation Class |      Silent      |      Silent      |        GPU       |        GPU       |        GPU       |       Tera       |        Tera       |
-|   [Quiet Level][11] |   [silent][12]   |   [silent][12]   |    [quiet][13]   |   [quieted][14]  |    [quiet][13]   |    [quiet][13]   |    [quiet][13]    |
-|         [Grade][15] | [industrial][17] | [industrial][17] | [industrial][17] | [industrial][17] | [industrial][17] | [industrial][17] |  [industrial][17] |
-|           CPU►Model |      i5-6400     |      i7-6700     |      i5-6400     |      i5-6400     |      i7-6700     |      i5-6400     |      i7-6700      |
-|           CPU►Clock |      3.6 GHz     |      4.0 GHz     |      3.6 GHz     |      3.6 GHz     |      4.0 GHz     |      3.6 GHz     |      4.0 GHz      |
-|              Memory |     8GB-DDR4     |     16GB-DDR4    |     16GB-DDR4    |     16GB-DDR4    |     32GB-DDR4    |     16GB-DDR4    |     32GB-DDR4     |
-|              SSD►GB |      480 GB      |      512 GB      |      480 GB      |      480 GB      |      512 GB      |      480 GB      |       512 GB      |
-|           SSD►Speed |     1040 MB/s    |     2500 MB/s    |     1040 MB/s    |    1040 MB/s     |     2500 MB/s    |     1040 MB/s    |     2500 MB/s     |
-| Display►Total Ports |         2        |         3        |         4        |         6        |         6        |         4        |         6         |
-|          Display►4K |     1 @ 30 Hz    |     2 @ 60 Hz    |     1 @ 60 Hz    |     2 @ 60 Hz    |     6 @ 60 Hz    |     1 @ 60 Hz    |     6 @ 60 Hz     |
-|     Extras►Wireless |        No        |    802.11 a/c    |        No        |        No        |    802.11 a/c    |        No        |     802.11 a/c    |
-|           GPU►Model |      HD 530      |      HD 530      |    Quadro K620   |      GTX 970     |   Quadro K1200   |    Quadro K620   |    Quadro K1200   |
-|          GPU►Memory |      shared      |      shared      |     2GB-DDR3     |     4GB-GDDR5    |     4GB-GDDR5    |     2GB-DDR3     |     4GB-GDDR5     |
-|      GPU►CUDA Cores |         —        |         —        |        384       |       1664       |        512       |        384       |        512        |
-|            HDD►Size |         —        |         —        |         —        |         —        |         —        |     2 TB Red     |      2 TB Red     |
-|       HDD►Benchmark |         —        |         —        |         —        |         —        |         —        |     300 MB/s     |      300 MB/s     |
-|           ViPC Cost |   **1010 USD**   |   **1496 USD**   |   **1160 USD**   |   **1310 USD**   |   **1946 USD**   |   **1264 USD**   |    **2086 USD**   |
+|    &nbsp;           | [ViPC-6400][9] | [ViPC-6700][10] | [ViPC-620][7] | [ViPC-970-W][??] | [ViPC-1200][8] | [ViPC-620-T][??] | [ViPC-1200-T][??] |
+|--------------------:|:--------------:|:---------------:|:-------------:|:----------------:|:--------------:|:----------------:|:-----------------:|
+|   Workstation Class |     Silent     |      Silent     |      GPU      |        GPU       |       GPU      |       Tera       |        Tera       |
+|   [Quiet Level][11] |  [silent][12]  |   [silent][12]  |  [quiet][13]  |   [quieted][14]  |   [quiet][13]  |    [quiet][13]   |    [quiet][13]    |
+|           CPU►Model |     i5-6400    |     i7-6700     |    i5-6400    |      i5-6400     |     i7-6700    |      i5-6400     |      i7-6700      |
+|           CPU►Clock |     3.6 GHz    |     4.0 GHz     |    3.6 GHz    |      3.6 GHz     |     4.0 GHz    |      3.6 GHz     |      4.0 GHz      |
+|              Memory |    8GB-DDR4    |    16GB-DDR4    |   16GB-DDR4   |     16GB-DDR4    |    32GB-DDR4   |     16GB-DDR4    |     32GB-DDR4     |
+|     Total Disk Size |     0.5 TB     |      0.5TB      |     0.5TB     |       0.5TB      |      0.5TB     |      2.5 TB      |       2.5 TB      |
+|        Boot Disk►GB |     256 GB     |      512 GB     |     256 GB    |      256 GB      |     512 GB     |      256 GB      |       512 GB      |
+|     Boot Disk►Speed |    2150 MB/s   |    2500 MB/s    |   2150 MB/s   |     2150 MB/s    |    2500 MB/s   |     2150 MB/s    |     2500 MB/s     |
+|        Data Disk►GB |     240 GB     |        —        |     240 GB    |      240 GB      |        —       |     2 TB Red     |      2 TB Red     |
+|     Data Disk►Speed |    450 MB/s    |        —        |    450 MB/s   |     450 MB/s     |        —       |     300 MB/s     |      300 MB/s     |
+|     Extras►Wireless |   802.11 a/c   |    802.11 a/c   |   802.11 a/c  |    802.11 a/c    |   802.11 a/c   |    802.11 a/c    |     802.11 a/c    |
+|           GPU►Model |     HD 530     |      HD 530     |  Quadro K620  |      GTX 970     |  Quadro K1200  |    Quadro K620   |    Quadro K1200   |
+|          GPU►Memory |     shared     |      shared     |    2GB-DDR3   |     4GB-GDDR5    |    4GB-GDDR5   |     2GB-DDR3     |     4GB-GDDR5     |
+|      GPU►CUDA Cores |        —       |        —        |      384      |       1664       |       512      |        384       |        512        |
+| Display►Total Ports |        2       |        3        |       4       |         4        |        6       |         4        |         6         |
+|          Display►4K |    1 @ 30 Hz   |    2 @ 60 Hz    |   1 @ 60 Hz   |     2 @ 60 Hz    |    6 @ 60 Hz   |     1 @ 60 Hz    |     6 @ 60 Hz     |
+|           ViPC Cost |  **1010 USD**  |   **1496 USD**  |  **1160 USD** |   **1310 USD**   |  **1946 USD**  |   **1264 USD**   |    **2086 USD**   |
 
 
 
@@ -411,6 +423,10 @@ If you want to install Linux on a PC you need a Linux Distribution. There are ar
 |   [Bitlocker][29]         |     No     |    Yes    |
 | [Domain Join][30]         |     No     |    Yes    |
 | [Business Experience][??] |     No     |    Yes    |
+
+[28]: #hyper-v "Run several Virtual PCs on one Workstation: 1) Linux in a Window 2) Increased Safety 3) Speed up Software / Web / Data Base Development. Click for more ..."
+[29]: #bitlocker
+[30]: #domain-join 
 
 For more more information → [Microsoft►Compare Windows 10 Editions](https://www.microsoft.com/en-us/WindowsForBusiness/Compare)
 
